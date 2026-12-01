@@ -118,6 +118,7 @@ window.INVITE_CONFIG = {
     shareButtons: true,
     whatsappShare: true,
     backgroundMusic: true,
+    downloadableInvitation: true,
 
     /* Prepared for future work; not implemented yet. */
     rsvp: false,
