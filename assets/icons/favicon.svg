@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="31" fill="#7A1E22"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#D9A857" stroke-width="2"/>
+  <text x="32" y="43" text-anchor="middle" font-size="34" fill="#F6E7C4" font-family="Noto Sans Devanagari, serif">ॐ</text>
+</svg>

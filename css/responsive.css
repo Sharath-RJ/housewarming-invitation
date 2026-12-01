@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Responsive layout — mobile first. Base styles (style.css) target phones.
+   ========================================================================== */
+
+/* ---------- Small phones: tighten spacing ---------- */
+@media (max-width: 360px) {
+  .countdown__units {
+    gap: var(--space-2);
+  }
+
+  .countdown__value {
+    font-size: 1.5rem;
+  }
+
+  .invitation__frame,
+  .ornate-frame {
+    padding-inline: var(--space-4);
+  }
+
+  .event-list__item {
+    padding-inline: var(--space-2);
+  }
+}
+
+/* ---------- Tablet and up ---------- */
+@media (min-width: 640px) {
+  .btn-group {
+    flex-wrap: nowrap;
+  }
+
+  /* Date and Time share the first row; Location takes the full second row. */
+  .event-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .event-list__item:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .event-list__item {
+    padding-inline: var(--space-6);
+  }
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 1.2rem;
+  }
+
+  .section {
+    text-align: center;
+  }
+
+  .event-list__value {
+    font-size: var(--fs-md);
+  }
+
+  .countdown__units {
+    gap: var(--space-4);
+  }
+
+  .family__names {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .invitation__frame {
+    padding: var(--space-10) var(--space-8);
+  }
+
+  .home__figure img {
+    max-height: 480px;
+    object-fit: cover;
+  }
+
+  .location__map {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    text-align: left;
+    justify-items: start;
+    gap: var(--space-8);
+    align-items: center;
+  }
+
+  .hero__content {
+    display: grid;
+    gap: var(--space-5);
+    justify-items: start;
+  }
+
+  .hero__figure {
+    margin: 0;
+    width: 100%;
+    justify-self: end;
+  }
+
+  .hero__support {
+    margin-inline: 0;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+
+  .location__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: var(--space-8);
+    align-items: center;
+    text-align: left;
+  }
+
+  .location__body {
+    margin-top: 0;
+  }
+
+  .location__description {
+    margin-inline: 0;
+  }
+
+  .location__body .btn-group {
+    justify-content: flex-start;
+  }
+
+  .location__map {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ---------- Print: keep the invitation readable on paper ---------- */
+@media print {
+  .music-toggle,
+  .toast,
+  .scroll-cue,
+  .sharing,
+  .btn-group {
+    display: none !important;
+  }
+
+  body {
+    opacity: 1;
+    background: #fff;
+  }
+
+  .invitation {
+    background: #fff;
+    color: var(--color-text);
+  }
+
+  .invitation h2,
+  .invitation .eyebrow,
+  .invitation__text {
+    color: var(--color-maroon);
+  }
+}
