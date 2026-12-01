@@ -223,37 +223,6 @@
       </div>
     </section>
 
-    <!-- ===== 6. Location and directions ===== -->
-    <section class="section" id="location" aria-labelledby="location-title">
-      <div class="container">
-        <header class="section__header" data-reveal>
-          <p class="eyebrow" data-i18n="ui.findWay">Find your way</p>
-          <h2 id="location-title" data-i18n="ui.locationDirections">Location &amp; Directions</h2>
-        </header>
-
-        <div class="location__grid" data-maps data-feature="maps" data-reveal>
-          <div class="location__map">
-            <iframe data-map-frame
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                    allowfullscreen></iframe>
-          </div>
-
-          <div class="location__body">
-            <p class="location__address" data-config="location.address" data-i18n="location.address">Punchakkari, Thiruvallam, Thiruvananthapuram, Kerala, India</p>
-            <p class="location__description" data-config="location.description" data-i18n="location.description"></p>
-            <div class="btn-group">
-              <a class="btn btn--primary" data-action="directions" href="https://www.google.com/maps/dir/?api=1" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-                <span data-i18n="ui.directions">Get Directions</span>
-              </a>
-            </div>
-            <p class="location__description" data-i18n="ui.directionsHint">Opens Google Maps in a new tab. Enter your starting point there to see the route.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ===== 7. Important notice ===== -->
     <section class="section section--ivory" aria-labelledby="notice-title">
       <div class="container">
@@ -282,6 +251,37 @@
         <p class="closing__text" data-config="messages.closing" data-i18n="messages.closing">We look forward to celebrating this special occasion with you and your blessings.</p>
         <p class="closing__ornament" aria-hidden="true">❖ ✦ ❖</p>
 
+      </div>
+    </section>
+
+    <!-- ===== 6. Location and directions ===== -->
+    <section class="section" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <header class="section__header" data-reveal>
+          <p class="eyebrow" data-i18n="ui.findWay">Find your way</p>
+          <h2 id="location-title" data-i18n="ui.locationDirections">Location &amp; Directions</h2>
+        </header>
+
+        <div class="location__grid" data-maps data-feature="maps" data-reveal>
+          <div class="location__map">
+            <iframe data-map-frame
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen></iframe>
+          </div>
+
+          <div class="location__body">
+            <p class="location__address" data-config="location.address" data-i18n="location.address">Punchakkari, Thiruvallam, Thiruvananthapuram, Kerala, India</p>
+            <p class="location__description" data-config="location.description" data-i18n="location.description"></p>
+            <div class="btn-group">
+              <a class="btn btn--primary" data-action="directions" href="https://www.google.com/maps/dir/?api=1" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                <span data-i18n="ui.directions">Get Directions</span>
+              </a>
+            </div>
+            <p class="location__description" data-i18n="ui.directionsHint">Opens Google Maps in a new tab. Enter your starting point there to see the route.</p>
+          </div>
+        </div>
       </div>
     </section>
 
