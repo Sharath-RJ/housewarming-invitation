@@ -46,7 +46,8 @@ window.INVITE_CONFIG = {
     name: "Punchakkari, Thiruvallom",
     address: "Punchakkari, Thiruvallom, Thiruvananthapuram, Kerala, India",
     /* Query used for the embedded map and the Get Directions destination. */
-    mapsQuery: "Punchakkari, Thiruvallom, Thiruvananthapuram, Kerala, India",
+    /* The exact place from the family's Google Maps link (plus code CXV8+8XP). */
+    mapsQuery: "CXV8+8XP Punchakkari Rural Development Co-operative Society Ltd No 1972, Punchakkari Rd, Thiruvananthapuram, Kerala 695027",
     description:
       "Our new home is located at Punchakkari, near Thiruvallom in Thiruvananthapuram. " +
       "Use the directions button to plan your route from wherever you are."
