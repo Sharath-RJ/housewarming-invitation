@@ -127,7 +127,6 @@ window.INVITE_CONFIG = {
     eventSchedule: false,
     languageSwitch: true,
     qrCode: false,
-    downloadableInvitation: false,
     guestMessages: false,
     analytics: false
   },
