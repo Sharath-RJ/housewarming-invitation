@@ -32,7 +32,7 @@ window.INVITE_CONFIG = {
     displayDate: "Monday, 28 December 2026",
     displayTime: "12:15 PM – 1:30 PM",
     description:
-      "Housewarming Ceremony at our new home in Punchakkari, Thiruvallom. " +
+      "Housewarming Ceremony at our new home in Punchakkari, Thiruvallam. " +
       "Your blessings and presence will make our new home auspicious and joyful.",
     /* Shown once the countdown reaches zero, while the event is in progress. */
     liveMessage: "The ceremony is in progress. Thank you for being with us.",
@@ -43,13 +43,13 @@ window.INVITE_CONFIG = {
   /* Location. Google Maps is queried by text, so no coordinates are needed and
      no API key is required. Do not add coordinates unless they are verified. */
   location: {
-    name: "Punchakkari, Thiruvallom",
-    address: "Punchakkari, Thiruvallom, Thiruvananthapuram, Kerala, India",
+    name: "Punchakkari, Thiruvallam",
+    address: "Punchakkari, Thiruvallam, Thiruvananthapuram, Kerala, India",
     /* Query used for the embedded map and the Get Directions destination. */
     /* The exact place from the family's Google Maps link (plus code CXV8+8XP). */
     mapsQuery: "CXV8+8XP Punchakkari Rural Development Co-operative Society Ltd No 1972, Punchakkari Rd, Thiruvananthapuram, Kerala 695027",
     description:
-      "Our new home is located at Punchakkari, near Thiruvallom in Thiruvananthapuram. " +
+      "Our new home is located at Punchakkari, near Thiruvallam in Thiruvananthapuram. " +
       "Use the directions button to plan your route from wherever you are."
   },
 
