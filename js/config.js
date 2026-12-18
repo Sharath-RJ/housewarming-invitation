@@ -40,14 +40,13 @@ window.INVITE_CONFIG = {
     endedMessage: "Thank you for joining us. Your blessings have made our new home complete."
   },
 
-  /* Location. Google Maps is queried by text, so no coordinates are needed and
-     no API key is required. Do not add coordinates unless they are verified. */
+  /* Location. Google Maps is queried without an API key. */
   location: {
     name: "Punchakkari, Thiruvallam",
     address: "Punchakkari, Thiruvallam, Thiruvananthapuram, Kerala, India",
     /* Query used for the embedded map and the Get Directions destination. */
-    /* The exact place from the family's Google Maps link (plus code CXV8+8XP). */
-    mapsQuery: "CXV8+8XP Punchakkari Rural Development Co-operative Society Ltd No 1972, Punchakkari Rd, Thiruvananthapuram, Kerala 695027",
+    /* Coordinates from the family's Google Maps link (8.442912, 76.969460). */
+    mapsQuery: "8.442912,76.969460",
     description:
       "Our new home is located at Punchakkari, near Thiruvallam in Thiruvananthapuram. " +
       "Use the directions button to plan your route from wherever you are."
